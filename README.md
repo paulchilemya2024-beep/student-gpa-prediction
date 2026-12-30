@@ -58,3 +58,23 @@ python -m gpa_predictor.statistics --output artifacts/statistics
 ```
 
 The checked-in report is a verified aggregate snapshot of the original dataset (2,392 observations). It includes five SVG visualizations and an aggregate JSON file for reproducibility. V1 model performance remains a separate validation task.
+
+## V3 — nested cross-validation and feature experimentation
+
+[Read the verified core experiment results and charts](docs/V3/RESULTS.md) and the [V3 learning guide](docs/V3_LEARNING.md).
+
+V3 adds a dependency-free implementation of Ridge, Lasso and Elastic Net, standardized inside each training fold; nested cross-validation; feature interactions and nonlinear terms; attendance/study ablations; a dummy baseline; and training-size learning curves. The previous data, notebook, V1/V2 results, and model artifact are unchanged. The new random folds are not the V1 split; the full dataset was previously explored, so this is development evidence only.
+
+```powershell
+python -m unittest discover -s tests -p test_experiments.py -v
+python -m gpa_predictor.experiments --output artifacts/v3
+```
+
+The core command creates an aggregate JSON report, Markdown, two charts and a portable JSON model (locally generated, not committed). An optional nonlinear nested comparison uses the same outer folds and tunes HistGradientBoosting, Random Forest, XGBoost and CatBoost using a grid of settings. Install these dependencies under Python 3.12:
+
+```powershell
+python -m pip install -r requirements-advanced.txt
+python -m gpa_predictor.advanced --output artifacts/v3-advanced.json
+```
+
+The optional advanced experiment has not been executed in the local dependency-free environment. It can also run via the manual Actions workflow input `run_advanced`. No advanced model scores are claimed until it runs.

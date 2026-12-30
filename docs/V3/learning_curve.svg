@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img"><title>Learning curve by training fraction</title><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif"><text x="30" y="36" font-size="24" font-weight="bold" fill="#152e46">Learning curve: fixed Ridge, engineered features</text><text x="30" y="61" font-size="15" fill="#53687a">Mean training and outer validation MAE (lower is better)</text>
+<line x1="85" x2="830" y1="315.0" y2="315.0" stroke="#dce7ee"/><text x="77" y="319.0" text-anchor="end" font-size="13" fill="#53687a">0.000</text>
+<line x1="85" x2="830" y1="256.25" y2="256.25" stroke="#dce7ee"/><text x="77" y="260.25" text-anchor="end" font-size="13" fill="#53687a">0.049</text>
+<line x1="85" x2="830" y1="197.5" y2="197.5" stroke="#dce7ee"/><text x="77" y="201.5" text-anchor="end" font-size="13" fill="#53687a">0.097</text>
+<line x1="85" x2="830" y1="138.75000000000003" y2="138.75000000000003" stroke="#dce7ee"/><text x="77" y="142.75000000000003" text-anchor="end" font-size="13" fill="#53687a">0.146</text>
+<line x1="85" x2="830" y1="80.0" y2="80.0" stroke="#dce7ee"/><text x="77" y="84.0" text-anchor="end" font-size="13" fill="#53687a">0.195</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="85.0,128.30714411864375 333.33333333333337,124.75485538534446 830.0,123.22665243871492"/>
+<circle cx="85.0" cy="128.30714411864375" r="5" fill="#2563eb"/>
+<circle cx="333.33333333333337" cy="124.75485538534446" r="5" fill="#2563eb"/>
+<circle cx="830.0" cy="123.22665243871492" r="5" fill="#2563eb"/>
+<polyline fill="none" stroke="#c2410c" stroke-width="3" points="85.0,119.16666666666666 333.33333333333337,119.7716457113998 830.0,120.96748643384232"/>
+<circle cx="85.0" cy="119.16666666666666" r="5" fill="#c2410c"/>
+<circle cx="333.33333333333337" cy="119.7716457113998" r="5" fill="#c2410c"/>
+<circle cx="830.0" cy="120.96748643384232" r="5" fill="#c2410c"/>
+<text x="85.0" y="339" text-anchor="middle" font-size="14">25% (n≈448)</text>
+<text x="333.33333333333337" y="339" text-anchor="middle" font-size="14">50% (n≈897)</text>
+<text x="830.0" y="339" text-anchor="middle" font-size="14">100% (n≈1794)</text>
+<text x="145" y="375" font-size="14" fill="#2563eb">Blue: training MAE</text><text x="510" y="375" font-size="14" fill="#c2410c">Orange: validation MAE</text></g></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img">
+<title>Ridge feature ablation</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="35" font-size="24" font-weight="bold" fill="#152e46">Ridge feature ablation</text>
+<text x="30" y="60" font-size="15" fill="#53687a">Mean outer-fold MAE; lower is better</text>
+<g font-family="Arial,sans-serif">
+<line x1="85" y1="325.0" x2="875" y2="325.0" stroke="#dee7ee"/>
+<text x="73" y="330.0" font-size="13" fill="#53687a" text-anchor="end">0.0</text>
+<line x1="85" y1="265.0" x2="875" y2="265.0" stroke="#dee7ee"/>
+<text x="73" y="270.0" font-size="13" fill="#53687a" text-anchor="end">0.2</text>
+<line x1="85" y1="205.0" x2="875" y2="205.0" stroke="#dee7ee"/>
+<text x="73" y="210.0" font-size="13" fill="#53687a" text-anchor="end">0.4</text>
+<line x1="85" y1="145.0" x2="875" y2="145.0" stroke="#dee7ee"/>
+<text x="73" y="150.0" font-size="13" fill="#53687a" text-anchor="end">0.7</text>
+<line x1="85" y1="85.0" x2="875" y2="85.0" stroke="#dee7ee"/>
+<text x="73" y="90.0" font-size="13" fill="#53687a" text-anchor="end">0.9</text>
+<text x="22" y="205.0" transform="rotate(-90,22,205.0)" font-size="13" text-anchor="middle" fill="#53687a">MAE (GPA points)</text>
+<rect x="122.525" y="282.2711942021689" width="122.45" height="42.728805797831086" fill="#157f83" rx="3"/>
+<text x="183.75" y="276.2711942021689" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">0.1596</text>
+<text x="183.75" y="349" font-size="13" text-anchor="middle" fill="#152e46">Engineered</text>
+<rect x="320.025" y="282.2444217674585" width="122.45" height="42.75557823254152" fill="#157f83" rx="3"/>
+<text x="381.25" y="276.2444217674585" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">0.1597</text>
+<text x="381.25" y="349" font-size="13" text-anchor="middle" fill="#152e46">Base</text>
+<rect x="517.525" y="125.00991271315897" width="122.45" height="199.99008728684103" fill="#157f83" rx="3"/>
+<text x="578.75" y="119.00991271315897" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">0.747</text>
+<text x="578.75" y="349" font-size="13" text-anchor="middle" fill="#152e46">No absences</text>
+<rect x="715.025" y="269.286563367615" width="122.45" height="55.71343663238503" fill="#157f83" rx="3"/>
+<text x="776.25" y="263.286563367615" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">0.2081</text>
+<text x="776.25" y="349" font-size="13" text-anchor="middle" fill="#152e46">No study</text>
+</g><text x="30" y="410" font-size="12" fill="#53687a">Source: student_performance.csv | Descriptive associations; not causal effects</text></svg>
