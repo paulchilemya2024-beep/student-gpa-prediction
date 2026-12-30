@@ -27,3 +27,21 @@ Exploratory analysis, model comparison, and error diagnostics for predicting stu
 ## Files
 - `student.ipynb` — Data exploration, preprocessing, model training, evaluation, plots, and error analysis
 - `ridge_gpa_model.joblib` — Saved `Ridge` regression model (`alpha=1.0`)
+
+## V1 — reproducible data science foundation
+
+The original notebook, dataset and saved Ridge artifact remain unchanged. The results above describe the original notebook, not the new V1 feature set or validation protocol.
+
+V1 adds schema validation, an explicit feature contract, a preprocessing-and-model pipeline, a mean baseline, five-fold model comparison on the historical training partition, and a development holdout report. The model excludes StudentID, GradeClass, Age, Gender and Ethnicity; GPA is the target, never a predictor. This changes the feature set, so the old metrics are not directly comparable. An independent final test set is still needed. See the [dataset card](docs/DATA_CARD.md) and [learning guide](docs/V1_LEARNING.md).
+
+### Run locally (Python 3.12)
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m gpa_predictor.data --output artifacts/data_quality.json
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe -m gpa_predictor.train --output artifacts
+```
+
+Outputs: aggregate data quality JSON, a training report with fold metrics and package versions, and a complete fitted `gpa_pipeline.joblib` artifact. Generated artifacts are ignored by Git; CI uploads the aggregate reports. Load only trusted Joblib files. This is research software, not a student decision-making system.
