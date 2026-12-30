@@ -45,3 +45,16 @@ py -3.12 -m venv .venv
 ```
 
 Outputs: aggregate data quality JSON, a training report with fold metrics and package versions, and a complete fitted `gpa_pipeline.joblib` artifact. Generated artifacts are ignored by Git; CI uploads the aggregate reports. Load only trusted Joblib files. This is research software, not a student decision-making system.
+
+## V2 — exploratory statistical research
+
+[Read the complete statistical report and charts](docs/V2/RESULTS.md) and the [V2 learning guide](docs/V2_LEARNING.md).
+
+V2 adds reproducible descriptive analysis, paired and group-based permutation tests, bootstrap percentile confidence intervals, effect sizes, Holm correction and a descriptive partial correlation. It uses previously explored data, not an independent confirmatory sample. The code is dependency-free; no predictions or original dataset rows are exported by the research report.
+
+```powershell
+python -m unittest discover -s tests -p test_statistics.py -v
+python -m gpa_predictor.statistics --output artifacts/statistics
+```
+
+The checked-in report is a verified aggregate snapshot of the original dataset (2,392 observations). It includes five SVG visualizations and an aggregate JSON file for reproducibility. V1 model performance remains a separate validation task.

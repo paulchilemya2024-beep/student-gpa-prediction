@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img">
+<title>GPA by parental support code</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="35" font-size="24" font-weight="bold" fill="#152e46">GPA by parental support code</text>
+<text x="30" y="60" font-size="15" fill="#53687a">Raw category codes; definitions unverified</text>
+<g font-family="Arial,sans-serif">
+<line x1="85" y1="325.0" x2="875" y2="325.0" stroke="#dee7ee"/>
+<text x="73" y="330.0" font-size="13" fill="#53687a" text-anchor="end">0.0</text>
+<line x1="85" y1="265.0" x2="875" y2="265.0" stroke="#dee7ee"/>
+<text x="73" y="270.0" font-size="13" fill="#53687a" text-anchor="end">1.0</text>
+<line x1="85" y1="205.0" x2="875" y2="205.0" stroke="#dee7ee"/>
+<text x="73" y="210.0" font-size="13" fill="#53687a" text-anchor="end">2.0</text>
+<line x1="85" y1="145.0" x2="875" y2="145.0" stroke="#dee7ee"/>
+<text x="73" y="150.0" font-size="13" fill="#53687a" text-anchor="end">3.0</text>
+<line x1="85" y1="85.0" x2="875" y2="85.0" stroke="#dee7ee"/>
+<text x="73" y="90.0" font-size="13" fill="#53687a" text-anchor="end">4.0</text>
+<text x="22" y="205.0" transform="rotate(-90,22,205.0)" font-size="13" text-anchor="middle" fill="#53687a">Mean GPA</text>
+<rect x="115.02000000000001" y="232.5923071870701" width="97.96" height="92.40769281292991" fill="#157f83" rx="3"/>
+<text x="164.0" y="226.5923071870701" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">1.54</text>
+<text x="164.0" y="349" font-size="13" text-anchor="middle" fill="#152e46">0</text>
+<text x="164.0" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=212</text>
+<rect x="273.02" y="219.65802742999603" width="97.96" height="105.34197257000397" fill="#157f83" rx="3"/>
+<text x="322.0" y="213.65802742999603" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">1.76</text>
+<text x="322.0" y="349" font-size="13" text-anchor="middle" fill="#152e46">1</text>
+<text x="322.0" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=489</text>
+<rect x="431.02" y="211.94524485778226" width="97.96" height="113.05475514221773" fill="#157f83" rx="3"/>
+<text x="480.0" y="205.94524485778226" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">1.88</text>
+<text x="480.0" y="349" font-size="13" text-anchor="middle" fill="#152e46">2</text>
+<text x="480.0" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=740</text>
+<rect x="589.02" y="202.45547472365735" width="97.96" height="122.54452527634265" fill="#157f83" rx="3"/>
+<text x="638.0" y="196.45547472365735" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">2.04</text>
+<text x="638.0" y="349" font-size="13" text-anchor="middle" fill="#152e46">3</text>
+<text x="638.0" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=697</text>
+<rect x="747.02" y="193.50728432524375" width="97.96" height="131.49271567475625" fill="#157f83" rx="3"/>
+<text x="796.0" y="187.50728432524375" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">2.19</text>
+<text x="796.0" y="349" font-size="13" text-anchor="middle" fill="#152e46">4</text>
+<text x="796.0" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=254</text>
+</g><text x="30" y="410" font-size="12" fill="#53687a">Source: student_performance.csv | Descriptive associations; not causal effects</text></svg>

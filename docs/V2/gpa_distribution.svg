@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img">
+<title>GPA distribution</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="35" font-size="24" font-weight="bold" fill="#152e46">GPA distribution</text>
+<text x="30" y="60" font-size="15" fill="#53687a">0.5-point GPA intervals; final band includes 4.0</text>
+<g font-family="Arial,sans-serif">
+<line x1="85" y1="325.0" x2="875" y2="325.0" stroke="#dee7ee"/>
+<text x="73" y="330.0" font-size="13" fill="#53687a" text-anchor="end">0.0</text>
+<line x1="85" y1="265.0" x2="875" y2="265.0" stroke="#dee7ee"/>
+<text x="73" y="270.0" font-size="13" fill="#53687a" text-anchor="end">125.7</text>
+<line x1="85" y1="205.0" x2="875" y2="205.0" stroke="#dee7ee"/>
+<text x="73" y="210.0" font-size="13" fill="#53687a" text-anchor="end">251.3</text>
+<line x1="85" y1="145.0" x2="875" y2="145.0" stroke="#dee7ee"/>
+<text x="73" y="150.0" font-size="13" fill="#53687a" text-anchor="end">377.0</text>
+<line x1="85" y1="85.0" x2="875" y2="85.0" stroke="#dee7ee"/>
+<text x="73" y="90.0" font-size="13" fill="#53687a" text-anchor="end">502.7</text>
+<text x="22" y="205.0" transform="rotate(-90,22,205.0)" font-size="13" text-anchor="middle" fill="#53687a">Student count</text>
+<rect x="103.7625" y="257.20338983050846" width="61.225" height="67.79661016949153" fill="#157f83" rx="3"/>
+<text x="134.375" y="251.20338983050846" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">142</text>
+<text x="134.375" y="349" font-size="13" text-anchor="middle" fill="#152e46">0.0–0.5</text>
+<rect x="202.5125" y="169.3542611601814" width="61.225" height="155.6457388398186" fill="#157f83" rx="3"/>
+<text x="233.125" y="163.3542611601814" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">326</text>
+<text x="233.125" y="349" font-size="13" text-anchor="middle" fill="#152e46">0.5–1.0</text>
+<rect x="301.2625" y="143.57245165910717" width="61.225" height="181.42754834089283" fill="#157f83" rx="3"/>
+<text x="331.875" y="137.57245165910717" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">380</text>
+<text x="331.875" y="349" font-size="13" text-anchor="middle" fill="#152e46">1.0–1.5</text>
+<rect x="400.0125" y="121.6101694915254" width="61.225" height="203.3898305084746" fill="#157f83" rx="3"/>
+<text x="430.625" y="115.6101694915254" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">426</text>
+<text x="430.625" y="349" font-size="13" text-anchor="middle" fill="#152e46">1.5–2.0</text>
+<rect x="498.7625" y="128.29434232513725" width="61.225" height="196.70565767486275" fill="#157f83" rx="3"/>
+<text x="529.375" y="122.29434232513725" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">412</text>
+<text x="529.375" y="349" font-size="13" text-anchor="middle" fill="#152e46">2.0–2.5</text>
+<rect x="597.5125" y="141.18524707567437" width="61.225" height="183.81475292432563" fill="#157f83" rx="3"/>
+<text x="628.125" y="135.18524707567437" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">385</text>
+<text x="628.125" y="349" font-size="13" text-anchor="middle" fill="#152e46">2.5–3.0</text>
+<rect x="696.2625" y="208.50441632847935" width="61.225" height="116.49558367152066" fill="#157f83" rx="3"/>
+<text x="726.875" y="202.50441632847935" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">244</text>
+<text x="726.875" y="349" font-size="13" text-anchor="middle" fill="#152e46">3.0–3.5</text>
+<rect x="795.0125" y="288.2370494151349" width="61.225" height="36.76295058486512" fill="#157f83" rx="3"/>
+<text x="825.625" y="282.2370494151349" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">77</text>
+<text x="825.625" y="349" font-size="13" text-anchor="middle" fill="#152e46">3.5–4.0</text>
+</g><text x="30" y="410" font-size="12" fill="#53687a">Source: student_performance.csv | Descriptive associations; not causal effects</text></svg>

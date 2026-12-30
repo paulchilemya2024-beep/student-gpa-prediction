@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img">
+<title>GPA by tutoring code</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="35" font-size="24" font-weight="bold" fill="#152e46">GPA by tutoring code</text>
+<text x="30" y="60" font-size="15" fill="#53687a">Raw category codes; definitions unverified</text>
+<g font-family="Arial,sans-serif">
+<line x1="85" y1="325.0" x2="875" y2="325.0" stroke="#dee7ee"/>
+<text x="73" y="330.0" font-size="13" fill="#53687a" text-anchor="end">0.0</text>
+<line x1="85" y1="265.0" x2="875" y2="265.0" stroke="#dee7ee"/>
+<text x="73" y="270.0" font-size="13" fill="#53687a" text-anchor="end">1.0</text>
+<line x1="85" y1="205.0" x2="875" y2="205.0" stroke="#dee7ee"/>
+<text x="73" y="210.0" font-size="13" fill="#53687a" text-anchor="end">2.0</text>
+<line x1="85" y1="145.0" x2="875" y2="145.0" stroke="#dee7ee"/>
+<text x="73" y="150.0" font-size="13" fill="#53687a" text-anchor="end">3.0</text>
+<line x1="85" y1="85.0" x2="875" y2="85.0" stroke="#dee7ee"/>
+<text x="73" y="90.0" font-size="13" fill="#53687a" text-anchor="end">4.0</text>
+<text x="22" y="205.0" transform="rotate(-90,22,205.0)" font-size="13" text-anchor="middle" fill="#53687a">Mean GPA</text>
+<rect x="160.05" y="215.86192072859188" width="244.9" height="109.13807927140812" fill="#157f83" rx="3"/>
+<text x="282.5" y="209.86192072859188" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">1.82</text>
+<text x="282.5" y="349" font-size="13" text-anchor="middle" fill="#152e46">0</text>
+<text x="282.5" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=1671</text>
+<rect x="555.05" y="198.50051635951434" width="244.9" height="126.49948364048566" fill="#157f83" rx="3"/>
+<text x="677.5" y="192.50051635951434" font-size="14" font-weight="bold" text-anchor="middle" fill="#152e46">2.11</text>
+<text x="677.5" y="349" font-size="13" text-anchor="middle" fill="#152e46">1</text>
+<text x="677.5" y="369" font-size="12" text-anchor="middle" fill="#53687a">n=721</text>
+</g><text x="30" y="410" font-size="12" fill="#53687a">Source: student_performance.csv | Descriptive associations; not causal effects</text></svg>

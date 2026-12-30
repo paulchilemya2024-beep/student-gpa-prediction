@@ -2,6 +2,7 @@ name: Data science validation
 on:
   push:
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -24,3 +25,19 @@ jobs:
           path: |
             artifacts/data_quality.json
             artifacts/training_report.json
+
+  statistics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_data.py -v
+      - run: python -m unittest discover -s tests -p test_statistics.py -v
+      - run: python -m gpa_predictor.statistics --output artifacts/statistics
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gpa-statistical-research
+          path: artifacts/statistics/
