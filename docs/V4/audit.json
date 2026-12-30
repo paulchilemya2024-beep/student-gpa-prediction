@@ -1,0 +1,748 @@
+{
+  "data": {
+    "rows": 2392,
+    "columns": 15,
+    "missing_values": 0,
+    "duplicate_student_ids": 0,
+    "sha256": "211b5cc8fb656bcaf96f6badefd2bd0f2700f8c329f7666a8c93cacd68ce8ce9",
+    "target": "GPA",
+    "target_min": 0.0,
+    "target_max": 4.0,
+    "features": [
+      "StudyTimeWeekly",
+      "Absences",
+      "ParentalEducation",
+      "ParentalSupport",
+      "Tutoring",
+      "Extracurricular",
+      "Sports",
+      "Music",
+      "Volunteering"
+    ],
+    "excluded": [
+      "StudentID",
+      "GradeClass",
+      "Gender",
+      "Ethnicity",
+      "Age"
+    ],
+    "status": "passed"
+  },
+  "seed": 42,
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "nominal_coverage": 0.9,
+  "model_variant": "engineered",
+  "scope": "Previously explored development data. Cross-fitted diagnostic estimates, not external validation or guarantees for real students.",
+  "overall": {
+    "n": 2392,
+    "raw": {
+      "mae": 0.1596773050073241,
+      "rmse": 0.19821734569791866,
+      "r2": 0.9530673778179909,
+      "out_of_range": 10
+    },
+    "clipped": {
+      "mae": 0.15925164388947716,
+      "rmse": 0.19793787105512536,
+      "r2": 0.9531996289188979,
+      "out_of_range": 0
+    },
+    "signed_error": -0.0007680207068000727,
+    "mean_actual": 1.9061863027265407,
+    "mean_predicted": 1.9054182820197405,
+    "coverage": 0.8925585284280937,
+    "mean_interval_width": 0.6275835378214984
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "proper_training_n": 1435,
+      "calibration_n": 359,
+      "validation_n": 598,
+      "alpha": 0.001,
+      "radius": 0.3181702445350463,
+      "metrics": {
+        "n": 598,
+        "raw": {
+          "mae": 0.15413109309022155,
+          "rmse": 0.19359572964999025,
+          "r2": 0.9572419939958199,
+          "out_of_range": 4
+        },
+        "clipped": {
+          "mae": 0.1529787574049752,
+          "rmse": 0.1928275050589626,
+          "r2": 0.9575806644683469,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0006757214599599759,
+        "mean_actual": 1.9317692280161103,
+        "mean_predicted": 1.9324449494760703,
+        "coverage": 0.9080267558528428,
+        "mean_interval_width": 0.6319662022332074
+      }
+    },
+    {
+      "fold": 1,
+      "proper_training_n": 1435,
+      "calibration_n": 359,
+      "validation_n": 598,
+      "alpha": 0.001,
+      "radius": 0.30038861681271234,
+      "metrics": {
+        "n": 598,
+        "raw": {
+          "mae": 0.16487761069893214,
+          "rmse": 0.20577990526194243,
+          "r2": 0.9495419986125521,
+          "out_of_range": 3
+        },
+        "clipped": {
+          "mae": 0.1644342606406794,
+          "rmse": 0.2054304880375221,
+          "r2": 0.9497132099464899,
+          "out_of_range": 0
+        },
+        "signed_error": 0.002441726114915624,
+        "mean_actual": 1.8789904546544172,
+        "mean_predicted": 1.8814321807693333,
+        "coverage": 0.8511705685618729,
+        "mean_interval_width": 0.5959640825569479
+      }
+    },
+    {
+      "fold": 2,
+      "proper_training_n": 1435,
+      "calibration_n": 359,
+      "validation_n": 598,
+      "alpha": 0.001,
+      "radius": 0.33090929752550524,
+      "metrics": {
+        "n": 598,
+        "raw": {
+          "mae": 0.15896243797322795,
+          "rmse": 0.19722734778764245,
+          "r2": 0.9511276886838702,
+          "out_of_range": 0
+        },
+        "clipped": {
+          "mae": 0.15896243797322795,
+          "rmse": 0.19722734778764245,
+          "r2": 0.9511276886838702,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0010884218138869648,
+        "mean_actual": 1.8858789219610723,
+        "mean_predicted": 1.886967343774959,
+        "coverage": 0.9080267558528428,
+        "mean_interval_width": 0.6580995315968041
+      }
+    },
+    {
+      "fold": 3,
+      "proper_training_n": 1435,
+      "calibration_n": 359,
+      "validation_n": 598,
+      "alpha": 0.001,
+      "radius": 0.31440151409955797,
+      "metrics": {
+        "n": 598,
+        "raw": {
+          "mae": 0.16073807826691483,
+          "rmse": 0.19605397695134621,
+          "r2": 0.9539489786700671,
+          "out_of_range": 3
+        },
+        "clipped": {
+          "mae": 0.16063111953902606,
+          "rmse": 0.19604806643625777,
+          "r2": 0.9539517552641236,
+          "out_of_range": 0
+        },
+        "signed_error": -0.007277952215962855,
+        "mean_actual": 1.9281066062745629,
+        "mean_predicted": 1.9208286540586001,
+        "coverage": 0.903010033444816,
+        "mean_interval_width": 0.6243043348990343
+      }
+    }
+  ],
+  "groups": {
+    "Age": {
+      "15": {
+        "suppressed": false,
+        "n": 630,
+        "raw": {
+          "mae": 0.17079476103025543,
+          "rmse": 0.2117065416160378,
+          "r2": 0.9469147803088932,
+          "out_of_range": 2
+        },
+        "clipped": {
+          "mae": 0.17016760343244966,
+          "rmse": 0.2111715377311233,
+          "r2": 0.9471827447534631,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0002994852465489796,
+        "mean_actual": 1.8985087248042187,
+        "mean_predicted": 1.8988082100507675,
+        "coverage": 0.8587301587301587,
+        "mean_interval_width": 0.6275440032562642
+      },
+      "16": {
+        "suppressed": false,
+        "n": 593,
+        "raw": {
+          "mae": 0.15396206871441345,
+          "rmse": 0.19156447495020898,
+          "r2": 0.956695626815009,
+          "out_of_range": 4
+        },
+        "clipped": {
+          "mae": 0.15347642801233577,
+          "rmse": 0.1912216275979428,
+          "r2": 0.9568504937742526,
+          "out_of_range": 0
+        },
+        "signed_error": -0.014381595213613485,
+        "mean_actual": 1.9075338618152753,
+        "mean_predicted": 1.893152266601662,
+        "coverage": 0.893760539629005,
+        "mean_interval_width": 0.6270902457652725
+      },
+      "17": {
+        "suppressed": false,
+        "n": 587,
+        "raw": {
+          "mae": 0.15187498309668038,
+          "rmse": 0.19001589369570185,
+          "r2": 0.9563080025823733,
+          "out_of_range": 3
+        },
+        "clipped": {
+          "mae": 0.1513461586496398,
+          "rmse": 0.1898191488084975,
+          "r2": 0.956398434247227,
+          "out_of_range": 0
+        },
+        "signed_error": -0.004999217026256645,
+        "mean_actual": 1.9270299664489532,
+        "mean_predicted": 1.9220307494226965,
+        "coverage": 0.9148211243611585,
+        "mean_interval_width": 0.626232719746531
+      },
+      "18": {
+        "suppressed": false,
+        "n": 582,
+        "raw": {
+          "mae": 0.16133555378532613,
+          "rmse": 0.19788415398612808,
+          "r2": 0.9527735108314357,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.16129317024490106,
+          "rmse": 0.19788151231145182,
+          "r2": 0.9527747717326776,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0162148541582368,
+        "mean_actual": 1.8921013215347662,
+        "mean_predicted": 1.9083161756930027,
+        "coverage": 0.9054982817869416,
+        "mean_interval_width": 0.6294913714562842
+      }
+    },
+    "Ethnicity": {
+      "0": {
+        "suppressed": false,
+        "n": 1207,
+        "raw": {
+          "mae": 0.15852846518580885,
+          "rmse": 0.19722513037122033,
+          "r2": 0.9533738941410943,
+          "out_of_range": 5
+        },
+        "clipped": {
+          "mae": 0.15791565921535222,
+          "rmse": 0.1967489520022326,
+          "r2": 0.9535987695455791,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0030087648755600413,
+        "mean_actual": 1.8759045956425342,
+        "mean_predicted": 1.878913360518094,
+        "coverage": 0.899751449875725,
+        "mean_interval_width": 0.62777791273472
+      },
+      "1": {
+        "suppressed": false,
+        "n": 493,
+        "raw": {
+          "mae": 0.16186690798579917,
+          "rmse": 0.20092286293485628,
+          "r2": 0.9530220704186882,
+          "out_of_range": 3
+        },
+        "clipped": {
+          "mae": 0.1613552919013996,
+          "rmse": 0.20073094543397593,
+          "r2": 0.9531117723153538,
+          "out_of_range": 0
+        },
+        "signed_error": -0.007207638763034997,
+        "mean_actual": 1.9464371639191038,
+        "mean_predicted": 1.9392295251560687,
+        "coverage": 0.8782961460446247,
+        "mean_interval_width": 0.6272965478833701
+      },
+      "2": {
+        "suppressed": false,
+        "n": 470,
+        "raw": {
+          "mae": 0.1610884746211342,
+          "rmse": 0.19826972984400734,
+          "r2": 0.9531544079921925,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.1610501669062983,
+          "rmse": 0.19826799049856272,
+          "r2": 0.9531552299059535,
+          "out_of_range": 0
+        },
+        "signed_error": -0.004138390488262253,
+        "mean_actual": 1.9221251422604306,
+        "mean_predicted": 1.9179867517721683,
+        "coverage": 0.8851063829787233,
+        "mean_interval_width": 0.6272516648932402
+      },
+      "3": {
+        "suppressed": false,
+        "n": 222,
+        "raw": {
+          "mae": 0.15807336661854043,
+          "rmse": 0.19743679923710794,
+          "r2": 0.9505727804037695,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.15803600971778847,
+          "rmse": 0.19743601465677574,
+          "r2": 0.9505731732337532,
+          "out_of_range": 0
+        },
+        "signed_error": 0.0001338950639313892,
+        "mean_actual": 1.9476957230037217,
+        "mean_predicted": 1.947829618067653,
+        "coverage": 0.9009009009009009,
+        "mean_interval_width": 0.627866672035553
+      }
+    },
+    "Gender": {
+      "0": {
+        "suppressed": false,
+        "n": 1170,
+        "raw": {
+          "mae": 0.1580733392505532,
+          "rmse": 0.1970222821145559,
+          "r2": 0.9534906242167915,
+          "out_of_range": 2
+        },
+        "clipped": {
+          "mae": 0.15804805488752402,
+          "rmse": 0.1970211498272333,
+          "r2": 0.9534911587941469,
+          "out_of_range": 0
+        },
+        "signed_error": 0.006640231485937128,
+        "mean_actual": 1.9186788948802058,
+        "mean_predicted": 1.9253191263661427,
+        "coverage": 0.8931623931623932,
+        "mean_interval_width": 0.6278167407774878
+      },
+      "1": {
+        "suppressed": false,
+        "n": 1222,
+        "raw": {
+          "mae": 0.1612130169021048,
+          "rmse": 0.19935484242048596,
+          "r2": 0.952648043083933,
+          "out_of_range": 8
+        },
+        "clipped": {
+          "mae": 0.16040401633815568,
+          "rmse": 0.19881162188485302,
+          "r2": 0.9529057494881201,
+          "out_of_range": 0
+        },
+        "signed_error": -0.007861028125378243,
+        "mean_actual": 1.894225310238989,
+        "mean_predicted": 1.8863642821136106,
+        "coverage": 0.8919803600654664,
+        "mean_interval_width": 0.6273602583955511
+      }
+    },
+    "Gender \u00d7 Ethnicity": {
+      "0 \u00d7 0": {
+        "suppressed": false,
+        "n": 592,
+        "raw": {
+          "mae": 0.15270624282951276,
+          "rmse": 0.1924463229777766,
+          "r2": 0.9561206964234464,
+          "out_of_range": 0
+        },
+        "clipped": {
+          "mae": 0.15270624282951276,
+          "rmse": 0.1924463229777766,
+          "r2": 0.9561206964234464,
+          "out_of_range": 0
+        },
+        "signed_error": 0.00927412141066154,
+        "mean_actual": 1.8822999143693708,
+        "mean_predicted": 1.8915740357800324,
+        "coverage": 0.9121621621621622,
+        "mean_interval_width": 0.6284426603528626
+      },
+      "0 \u00d7 1": {
+        "suppressed": false,
+        "n": 251,
+        "raw": {
+          "mae": 0.16769291030148611,
+          "rmse": 0.20616993049404786,
+          "r2": 0.9465115299462256,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.16760809168484386,
+          "rmse": 0.20616555118712368,
+          "r2": 0.946513802245963,
+          "out_of_range": 0
+        },
+        "signed_error": -0.001254635757290744,
+        "mean_actual": 1.9993849943290163,
+        "mean_predicted": 1.9981303585717256,
+        "coverage": 0.8565737051792829,
+        "mean_interval_width": 0.6302154816475318
+      },
+      "0 \u00d7 2": {
+        "suppressed": false,
+        "n": 225,
+        "raw": {
+          "mae": 0.1520370923215191,
+          "rmse": 0.1906382984715832,
+          "r2": 0.9582160297719852,
+          "out_of_range": 0
+        },
+        "clipped": {
+          "mae": 0.1520370923215191,
+          "rmse": 0.1906382984715832,
+          "r2": 0.9582160297719852,
+          "out_of_range": 0
+        },
+        "signed_error": 0.004250355095117918,
+        "mean_actual": 1.8954112031998727,
+        "mean_predicted": 1.8996615582949905,
+        "coverage": 0.8933333333333333,
+        "mean_interval_width": 0.6243357991876142
+      },
+      "0 \u00d7 3": {
+        "suppressed": false,
+        "n": 102,
+        "raw": {
+          "mae": 0.1788671069613811,
+          "rmse": 0.21341187879571688,
+          "r2": 0.9409862326041266,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.17878580076562686,
+          "rmse": 0.21341029900165553,
+          "r2": 0.9409871063067032,
+          "out_of_range": 0
+        },
+        "signed_error": 0.016052692569737778,
+        "mean_actual": 1.9825451314374376,
+        "mean_predicted": 1.9985978240071753,
+        "coverage": 0.8725490196078431,
+        "mean_interval_width": 0.6259597163727705
+      },
+      "1 \u00d7 0": {
+        "suppressed": false,
+        "n": 615,
+        "raw": {
+          "mae": 0.16413294589300764,
+          "rmse": 0.2017183059015222,
+          "r2": 0.9506636366805027,
+          "out_of_range": 5
+        },
+        "clipped": {
+          "mae": 0.16293025189895702,
+          "rmse": 0.20080360323262483,
+          "r2": 0.9511100590820508,
+          "out_of_range": 0
+        },
+        "signed_error": -0.0030222775127002627,
+        "mean_actual": 1.8697484514371887,
+        "mean_predicted": 1.8667261739244885,
+        "coverage": 0.8878048780487805,
+        "mean_interval_width": 0.6271380255966056
+      },
+      "1 \u00d7 1": {
+        "suppressed": false,
+        "n": 242,
+        "raw": {
+          "mae": 0.15582423616250404,
+          "rmse": 0.19533180445015,
+          "r2": 0.9585494996713586,
+          "out_of_range": 2
+        },
+        "clipped": {
+          "mae": 0.1548699499772487,
+          "rmse": 0.1949342226595137,
+          "r2": 0.9587180661000089,
+          "out_of_range": 0
+        },
+        "signed_error": -0.013382034442546598,
+        "mean_actual": 1.8915201993203927,
+        "mean_predicted": 1.8781381648778461,
+        "coverage": 0.9008264462809917,
+        "mean_interval_width": 0.624269058731285
+      },
+      "1 \u00d7 2": {
+        "suppressed": false,
+        "n": 245,
+        "raw": {
+          "mae": 0.16940096856976034,
+          "rmse": 0.20502812274102597,
+          "r2": 0.948088797881709,
+          "out_of_range": 1
+        },
+        "clipped": {
+          "mae": 0.16932748030048328,
+          "rmse": 0.20502489601486812,
+          "r2": 0.9480904318225893,
+          "out_of_range": 0
+        },
+        "signed_error": -0.011842340513815471,
+        "mean_actual": 1.9466583516017597,
+        "mean_predicted": 1.9348160110879442,
+        "coverage": 0.8775510204081632,
+        "mean_interval_width": 0.6299295007453458
+      },
+      "1 \u00d7 3": {
+        "suppressed": false,
+        "n": 120,
+        "raw": {
+          "mae": 0.14039868732712582,
+          "rmse": 0.18276337275994042,
+          "r2": 0.9583049739822904,
+          "out_of_range": 0
+        },
+        "clipped": {
+          "mae": 0.14039868732712582,
+          "rmse": 0.18276337275994042,
+          "r2": 0.9583049739822904,
+          "out_of_range": 0
+        },
+        "signed_error": -0.013397082816004042,
+        "mean_actual": 1.9180737258350635,
+        "mean_predicted": 1.9046766430190594,
+        "coverage": 0.925,
+        "mean_interval_width": 0.6294875843489182
+      }
+    }
+  },
+  "group_gaps": {
+    "Age": {
+      "mae_max_minus_min": 0.018821444782809865,
+      "coverage_max_minus_min": 0.0560909656309998,
+      "reported_groups": 4
+    },
+    "Ethnicity": {
+      "mae_max_minus_min": 0.0034396326860473836,
+      "coverage_max_minus_min": 0.02260475485627622,
+      "reported_groups": 4
+    },
+    "Gender": {
+      "mae_max_minus_min": 0.0023559614506316606,
+      "coverage_max_minus_min": 0.0011820330969267712,
+      "reported_groups": 2
+    },
+    "Gender \u00d7 Ethnicity": {
+      "mae_max_minus_min": 0.03838711343850104,
+      "coverage_max_minus_min": 0.06842629482071716,
+      "reported_groups": 8
+    }
+  },
+  "minimum_group_n": 30,
+  "permutation_repeats": 5,
+  "permutation_importance": {
+    "StudyTimeWeekly": {
+      "mean_mae_increase": 0.08323357049937045,
+      "fold_mean_values": [
+        0.0912744533732472,
+        0.07604242520502666,
+        0.08147950217358788,
+        0.08413790124562008
+      ]
+    },
+    "Absences": {
+      "mean_mae_increase": 0.8139054029882876,
+      "fold_mean_values": [
+        0.8119297916598576,
+        0.8136731042084913,
+        0.8038994825081996,
+        0.8261192335766019
+      ]
+    },
+    "ParentalEducation": {
+      "mean_mae_increase": -0.0004378173980857727,
+      "fold_mean_values": [
+        0.00046218001630142226,
+        -0.0015129995360586511,
+        2.962705579694358e-05,
+        -0.0007300771283828056
+      ]
+    },
+    "ParentalSupport": {
+      "mean_mae_increase": 0.09002459221897738,
+      "fold_mean_values": [
+        0.09067554359126342,
+        0.08595048687813747,
+        0.09954355602574352,
+        0.08392878238076507
+      ]
+    },
+    "Tutoring": {
+      "mean_mae_increase": 0.04533880336627513,
+      "fold_mean_values": [
+        0.056384477671991486,
+        0.04160904713828019,
+        0.043296768107768745,
+        0.04006492054706012
+      ]
+    },
+    "Extracurricular": {
+      "mean_mae_increase": 0.032141107984349465,
+      "fold_mean_values": [
+        0.03445755624783092,
+        0.037967173272352675,
+        0.029247439815395064,
+        0.026892262601819195
+      ]
+    },
+    "Sports": {
+      "mean_mae_increase": 0.028755893547736347,
+      "fold_mean_values": [
+        0.030611753663871522,
+        0.027394078506705062,
+        0.025075439127555672,
+        0.031942302892813135
+      ]
+    },
+    "Music": {
+      "mean_mae_increase": 0.011798596329886057,
+      "fold_mean_values": [
+        0.013401690175932212,
+        0.010907984594987829,
+        0.009966249648168451,
+        0.012918460900455741
+      ]
+    },
+    "Volunteering": {
+      "mean_mae_increase": -7.766158090001525e-06,
+      "fold_mean_values": [
+        6.81768271387162e-05,
+        0.00010730384409167182,
+        -0.00026588076858086727,
+        5.9335464990473155e-05
+      ]
+    }
+  },
+  "mean_absolute_contributions": {
+    "study": 0.14044434732947642,
+    "absences": 0.7164346593839014,
+    "ParentalEducation_1": 0.008651333591905085,
+    "ParentalEducation_2": 0.005214406131227645,
+    "ParentalEducation_3": 0.007031360806861405,
+    "ParentalEducation_4": 0.0014391554196759742,
+    "ParentalSupport_1": 0.051777477383180795,
+    "ParentalSupport_2": 0.13133663696909945,
+    "ParentalSupport_3": 0.18817921368220264,
+    "ParentalSupport_4": 0.11580262972641767,
+    "Tutoring_1": 0.10823576142914322,
+    "Extracurricular_1": 0.08269194983827284,
+    "Sports_1": 0.07543635135692715,
+    "Music_1": 0.037823085109674276,
+    "Volunteering_1": 0.0066281866494329565,
+    "study_squared": 0.007125051149242552,
+    "absences_squared": 0.01576508254664646,
+    "study_x_absences": 0.008401163829376024,
+    "study_x_tutoring": 0.006534347353810228,
+    "multiple_activities": 0.015865874868572383
+  },
+  "synthetic_example": {
+    "profile": {
+      "StudyTimeWeekly": 12.0,
+      "Absences": 8,
+      "ParentalEducation": 2,
+      "ParentalSupport": 3,
+      "Tutoring": 1,
+      "Extracurricular": 1,
+      "Sports": 0,
+      "Music": 0,
+      "Volunteering": 1
+    },
+    "explanation": {
+      "baseline": 1.9204574802143926,
+      "contributions": {
+        "study": 0.06560499091318048,
+        "absences": 0.6411972171287786,
+        "ParentalEducation_1": 0.005102828098977886,
+        "ParentalEducation_2": -0.0005044189366270517,
+        "ParentalEducation_3": 0.0013593971731136673,
+        "ParentalEducation_4": -0.0004210238944008976,
+        "ParentalSupport_1": -0.03300295657879943,
+        "ParentalSupport_2": -0.09661716534659248,
+        "ParentalSupport_3": 0.3317430326437212,
+        "ParentalSupport_4": -0.06743512098058395,
+        "Tutoring_1": 0.16774822438820752,
+        "Extracurricular_1": 0.10493521954200803,
+        "Sports_1": -0.05435112380063104,
+        "Music_1": -0.024153103410661816,
+        "Volunteering_1": -0.023388828122593262,
+        "study_squared": -0.0010645303154855944,
+        "absences_squared": -0.0013670831949983975,
+        "study_x_absences": -0.002584876261368298,
+        "study_x_tutoring": 0.008844921059567797,
+        "multiple_activities": 0.03383661325734923
+      },
+      "raw_prediction": 2.9759396935765547,
+      "clipping_adjustment": 0.0,
+      "prediction": 2.9759396935765547,
+      "interval": [
+        2.6633140143017284,
+        3.288565372851381
+      ],
+      "nominal_coverage": 0.9,
+      "notice": "Development estimate, not a causal claim or student decision tool."
+    }
+  },
+  "final_development_fit": {
+    "proper_training_n": 1913,
+    "calibration_n": 479,
+    "radius": 0.31262567927482654,
+    "alpha": 0.001
+  },
+  "limitations": [
+    "Split conformal assumes exchangeability and offers marginal, not individual or group-conditional coverage under the method's assumptions. Model-family selection used previously explored data, so report coverage is not an independent empirical guarantee.",
+    "Demographic codes are audit-only, definitions unverified; exclusion does not remove proxies. Group gaps are descriptive, not proof of discrimination or fairness.",
+    "Permutation breaks joint feature relationships; importance and centered additive contributions describe the fitted model, not the effect of changing student behavior.",
+    "Point clipping enforces the known 0\u20134 GPA range but does not correct data leakage or target bias.",
+    "Source, feature timing, sampling and external validity remain unknown. Do not use for access, placement, discipline or other consequential student decisions."
+  ]
+}

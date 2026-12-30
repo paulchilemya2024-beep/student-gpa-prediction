@@ -78,3 +78,16 @@ python -m gpa_predictor.advanced --output artifacts/v3-advanced.json
 ```
 
 The optional advanced experiment has not been executed in the local dependency-free environment. It can also run via the manual Actions workflow input `run_advanced`. No advanced model scores are claimed until it runs.
+
+## V4 — explainability, fairness diagnostics and uncertainty
+
+[Read the V4 audit report](docs/V4/RESULTS.md), [model card](docs/MODEL_CARD.md) and [V4 learning guide](docs/V4_LEARNING.md).
+
+The selected V3 Ridge feature set now has exact additive explanations, validation-only raw-feature permutation importance, GPA bounds, split-conformal prediction intervals, and demographic error/coverage diagnostics. Proper training, calibration and outer validation are disjoint within each fold. The prior full-dataset exploration means this remains development evidence, not independent evaluation. Group codes are audit-only, and small groups have metrics suppressed.
+
+```powershell
+python -m unittest discover -s tests -p test_audit.py -v
+python -m gpa_predictor.audit --output artifacts/v4
+```
+
+No external libraries are needed for V4. The generated calibrated model JSON remains local; the checked-in audit contains aggregate metrics and a manually specified synthetic example, never individual observed predictions. The strict prediction input contract and explanation function provide a foundation for the next interactive dashboard. Do not use the model for consequential student decisions.

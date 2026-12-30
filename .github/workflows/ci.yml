@@ -84,3 +84,21 @@ jobs:
         with:
           name: gpa-advanced-experiments
           path: artifacts/v3-advanced.json
+
+  responsible-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_audit.py -v
+      - run: python -m gpa_predictor.audit --output artifacts/v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gpa-responsible-audit
+          path: |
+            artifacts/v4/audit.json
+            artifacts/v4/RESULTS.md
+            artifacts/v4/*.svg
