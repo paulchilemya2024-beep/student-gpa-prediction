@@ -102,3 +102,13 @@ jobs:
             artifacts/v4/audit.json
             artifacts/v4/RESULTS.md
             artifacts/v4/*.svg
+
+  dashboard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_dashboard.py -v

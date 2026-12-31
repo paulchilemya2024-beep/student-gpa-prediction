@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student GPA Predictor | Research dashboard</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="mark">G</span><span>GPA Predictor<small>Research dashboard</small></span></a>
+    <nav aria-label="Research sections">
+      <a href="#overview" class="navlink active"><span class="nav-icon">◫</span> Overview</a>
+      <a href="#simulator" class="navlink"><span class="nav-icon">↗</span> Scenario simulator</a>
+      <a href="#explore" class="navlink"><span class="nav-icon">▥</span> Data explorer</a>
+      <a href="#models" class="navlink"><span class="nav-icon">◈</span> Model experiments</a>
+      <a href="#fairness" class="navlink"><span class="nav-icon">◎</span> Responsible AI</a>
+    </nav>
+    <div class="side-bottom"><div class="status-dot"></div><div><strong>Local research</strong><small>V5 · Development data</small></div></div>
+  </aside>
+  <main>
+    <header class="page-head" id="overview">
+      <div><p class="eyebrow">EDUCATIONAL DATA SCIENCE</p><h1>Student performance analytics</h1><p class="intro">Explore observed GPA patterns, model behavior, and calibrated uncertainty using the existing research dataset.</p></div>
+      <div class="live"><span class="status-dot"></span> <span id="connection">Connecting to model</span></div>
+    </header>
+    <div id="notice" class="notice" role="status">Loading verified research reports and calibrated model…</div>
+    <section class="metrics" aria-label="Research metrics">
+      <article class="metric"><span>Validated records</span><strong id="records">—</strong><small>Data quality checked</small></article>
+      <article class="metric"><span>Mean recorded GPA</span><strong id="mean-gpa">—</strong><small>Original dataset</small></article>
+      <article class="metric"><span>V4 bounded MAE</span><strong id="mae">—</strong><small>GPA points · lower is better</small></article>
+      <article class="metric"><span>Interval coverage</span><strong id="coverage">—</strong><small>Nominal target: 90%</small></article>
+    </section>
+    <section id="simulator" class="section">
+      <div class="section-head"><div><h2>Scenario simulator</h2><p>Explore the fitted model with a fictional profile. Not a forecast of an intervention.</p></div><button id="reset" class="button secondary" type="button">Reset scenario</button></div>
+      <div class="sim-grid">
+        <article class="panel controls">
+          <h3>Profile inputs</h3><p class="muted">Nine model inputs; demographic fields are not requested.</p>
+          <form id="profile-form">
+            <div class="range-control"><label for="study">Weekly study hours <output id="study-value">12</output></label><input id="study" name="StudyTimeWeekly" type="range" min="0" max="20" step=".5" value="12"><div class="range-ends"><span>0 hours</span><span>20 hours</span></div></div>
+            <div class="range-control"><label for="absence">Number of absences <output id="absence-value">8</output></label><input id="absence" name="Absences" type="range" min="0" max="29" step="1" value="8"><div class="range-ends"><span>0</span><span>29</span></div></div>
+            <div class="select-grid"><label>Parental education code<select name="ParentalEducation"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><label>Parental support code<select name="ParentalSupport"><option>0</option><option>1</option><option>2</option><option selected>3</option><option>4</option></select></label></div>
+            <fieldset><legend>Activity and support codes</legend><div class="checks">
+              <label><input type="checkbox" name="Tutoring" checked> Tutoring</label><label><input type="checkbox" name="Extracurricular" checked> Extracurricular</label><label><input type="checkbox" name="Sports"> Sports</label><label><input type="checkbox" name="Music"> Music</label><label><input type="checkbox" name="Volunteering" checked> Volunteering</label>
+            </div></fieldset>
+            <small class="muted">Checked = raw code 1; unchecked = code 0. Source code meanings remain unverified.</small>
+            <button class="button primary" type="submit" id="run">Calculate estimate <span>→</span></button>
+          </form>
+        </article>
+        <article class="panel prediction-panel">
+          <div class="prediction-top"><div><h3>Estimated GPA</h3><span class="muted">V4 calibrated Ridge model</span></div><span class="pill">Synthetic scenario</span></div>
+          <div class="estimate"><strong id="prediction">—</strong><span>/ 4.00</span></div>
+          <div id="interval-track" class="track"><div class="interval-fill" id="interval-fill"></div><div class="point" id="point"></div></div><div class="range-ends"><span>0.00</span><span>1.00</span><span>2.00</span><span>3.00</span><span>4.00</span></div>
+          <div class="interval-info"><div><span>90% nominal interval</span><strong id="interval">—</strong></div><div><span>Difference from default</span><strong id="delta">—</strong></div></div>
+          <p class="muted">Intervals describe marginal uncertainty under conformal assumptions, not guaranteed individual outcomes.</p>
+          <div class="divider"></div><h3>Model contributions</h3><p class="muted" id="baseline">Relative to training means</p><div id="contrib" class="chart" aria-live="polite"></div><div class="small-note" id="clipping"></div>
+          <div id="prediction-status" class="small-note" role="status" aria-live="polite"></div>
+        </article>
+      </div>
+    </section>
+    <section id="explore" class="section"><div class="section-head"><div><h2>Data explorer</h2><p>Aggregate SQLite queries and exploratory statistics from 2,392 records.</p></div><label class="filter">Group by<select id="explore-select"><option value="attendance">Absences</option><option value="study">Weekly study hours</option><option value="tutoring">Tutoring code</option><option value="support">Parental support code</option></select></label></div>
+      <div class="split-grid"><article class="panel"><h3 id="explore-title">Mean GPA by absences</h3><div id="explore-chart" class="chart"></div><div class="small-note">GPA scale 0–4. The groups show observed associations, not intervention effects.</div></article><article class="panel"><h3>Statistical research</h3><div id="statistics" class="stat-list"></div><p class="muted">Holm-adjusted exploratory permutation tests; individual bootstrap intervals. Source and timing are unverified.</p></article></div>
+    </section>
+    <section id="models" class="section"><div class="section-head"><div><h2>Model experiments</h2><p>Four outer folds, three inner folds and training-only hyperparameter selection.</p></div></div>
+      <div class="split-grid"><article class="panel"><h3>Cross-validated MAE</h3><p class="muted">Lower is better · GPA points</p><div id="model-chart" class="chart"></div></article><article class="panel"><h3>Learning curve</h3><p class="muted">Fixed engineered Ridge, alpha 0.01</p><div id="curve" class="curve"></div><h3 class="sub-title">Feature ablation</h3><div id="ablation" class="stat-list"></div></article></div>
+    </section>
+    <section id="fairness" class="section"><div class="section-head"><div><h2>Responsible AI</h2><p>Inspect group-level reliability and model dependence without using demographic codes as predictors.</p></div><label class="filter">Audit dimension<select id="audit-select"><option>Age</option><option>Gender</option><option>Ethnicity</option><option>Gender × Ethnicity</option></select></label></div>
+      <div class="split-grid"><article class="panel"><h3>Interval coverage by group</h3><p id="gap" class="muted">Nominal overall target: 90%</p><div id="audit-chart" class="chart"></div><div class="table-wrap"><table><thead><tr><th>Code</th><th>n</th><th>MAE</th><th>Bias</th><th>Coverage</th></tr></thead><tbody id="audit-table"></tbody></table></div></article><article class="panel"><h3>Permutation importance</h3><p class="muted">Increase in outer-fold MAE after shuffling one raw predictor.</p><div id="importance" class="chart"></div><p class="small-note">Not causal effects. Unknown provenance and category definitions limit interpretation. No group-conditional coverage guarantee.</p></article></div>
+    </section>
+    <footer>Student GPA Predictor · V5 research dashboard <span>Local analysis only. Do not use for consequential student decisions.</span></footer>
+  </main>
+</div>
+</body>
+</html>

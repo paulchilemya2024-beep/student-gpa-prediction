@@ -91,3 +91,15 @@ python -m gpa_predictor.audit --output artifacts/v4
 ```
 
 No external libraries are needed for V4. The generated calibrated model JSON remains local; the checked-in audit contains aggregate metrics and a manually specified synthetic example, never individual observed predictions. The strict prediction input contract and explanation function provide a foundation for the next interactive dashboard. Do not use the model for consequential student decisions.
+
+## V5 — Interactive research dashboard and SQL analytics
+
+Run locally with Python 3.12 or newer (no third-party packages needed):
+
+```powershell
+python -m gpa_predictor.dashboard
+```
+
+Open http://127.0.0.1:8765. Explore SQLite aggregations, scenario predictions from the actual calibrated V4 model, model comparison, feature ablation, learning curves and subgroup audit charts. Use only fictional profiles; this is a local research demonstration, not a decision tool. The server verifies dataset fingerprints and the V4 calibration snapshot before serving. See [V5 learning guide](docs/V5_LEARNING.md).
+
+Test: `python -m unittest discover -s tests -p test_dashboard.py -v`.
