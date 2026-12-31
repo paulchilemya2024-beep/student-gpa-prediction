@@ -122,4 +122,17 @@ docker compose config
 docker compose up --build
 ``
 
-The multi-stage container serves the model and aggregate research only, without copying the CSV into its runtime stage. Waitress is used in the container; the dependency-free development server remains available locally. Docker Compose binds the service to loopback. This is not a public production service. Container runtime is pending verification; the local release and HTTP serving tests passed.
+The multi-stage container serves the model and aggregate research only, without copying the CSV into its runtime stage. Waitress is used in the container; the dependency-free development server remains available locally. Docker Compose binds the service to loopback. This is not a public production service. The local release and HTTP serving tests passed; the V6 GitHub Actions run also built the container and verified readiness, prediction and metrics.
+
+## V7 — Monitoring, drift detection and retraining policy
+
+Read the [verified monitoring stress-test report](docs/V7/RESULTS.md), [V7 learning guide](docs/V7_LEARNING.md), [monitoring policy](docs/MONITORING_POLICY.md) and [architecture overview](docs/ARCHITECTURE.md).
+
+```powershell
+python -m gpa_predictor.release
+python -m gpa_predictor.monitor demo
+```
+
+V7 monitors schema quality, feature and output drift (PSI and Jensen-Shannon divergence), labeled MAE/coverage degradation and alert thresholds. Four reproducible stress tests include a historical replay and controlled synthetic input, outcome and invalid-row perturbations. No real production shift is claimed. A compatible release-bound reference and aggregate reports are generated locally; the monitor does not retain inference requests or automatically retrain. Use `python -m gpa_predictor.monitor init` then `python -m gpa_predictor.monitor check --batch examples/fictional_batch.csv` to exercise the batch contract (the small example intentionally triggers the insufficient-sample warning).
+
+The seven-version research lifecycle is implemented. Remaining limitations include unverified dataset provenance, lack of external validation, optional XGBoost/CatBoost experiments not yet run, and local-only serving. The monitoring stage uses the existing V6 release protocol.
