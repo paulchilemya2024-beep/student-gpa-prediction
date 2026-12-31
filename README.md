@@ -28,7 +28,7 @@ Exploratory analysis, model comparison, and error diagnostics for predicting stu
 - `student.ipynb` — Data exploration, preprocessing, model training, evaluation, plots, and error analysis
 - `ridge_gpa_model.joblib` — Saved `Ridge` regression model (`alpha=1.0`)
 
-## V1 — reproducible data science foundation
+## V1 - reproducible data science foundation
 
 The original notebook, dataset and saved Ridge artifact remain unchanged. The results above describe the original notebook, not the new V1 feature set or validation protocol.
 
@@ -46,7 +46,7 @@ py -3.12 -m venv .venv
 
 Outputs: aggregate data quality JSON, a training report with fold metrics and package versions, and a complete fitted `gpa_pipeline.joblib` artifact. Generated artifacts are ignored by Git; CI uploads the aggregate reports. Load only trusted Joblib files. This is research software, not a student decision-making system.
 
-## V2 — exploratory statistical research
+## V2 - exploratory statistical research
 
 [Read the complete statistical report and charts](docs/V2/RESULTS.md) and the [V2 learning guide](docs/V2_LEARNING.md).
 
@@ -59,7 +59,7 @@ python -m gpa_predictor.statistics --output artifacts/statistics
 
 The checked-in report is a verified aggregate snapshot of the original dataset (2,392 observations). It includes five SVG visualizations and an aggregate JSON file for reproducibility. V1 model performance remains a separate validation task.
 
-## V3 — nested cross-validation and feature experimentation
+## V3 - nested cross-validation and feature experimentation
 
 [Read the verified core experiment results and charts](docs/V3/RESULTS.md) and the [V3 learning guide](docs/V3_LEARNING.md).
 
@@ -79,7 +79,7 @@ python -m gpa_predictor.advanced --output artifacts/v3-advanced.json
 
 The optional advanced experiment has not been executed in the local dependency-free environment. It can also run via the manual Actions workflow input `run_advanced`. No advanced model scores are claimed until it runs.
 
-## V4 — explainability, fairness diagnostics and uncertainty
+## V4 - explainability, fairness diagnostics and uncertainty
 
 [Read the V4 audit report](docs/V4/RESULTS.md), [model card](docs/MODEL_CARD.md) and [V4 learning guide](docs/V4_LEARNING.md).
 
@@ -92,7 +92,7 @@ python -m gpa_predictor.audit --output artifacts/v4
 
 No external libraries are needed for V4. The generated calibrated model JSON remains local; the checked-in audit contains aggregate metrics and a manually specified synthetic example, never individual observed predictions. The strict prediction input contract and explanation function provide a foundation for the next interactive dashboard. Do not use the model for consequential student decisions.
 
-## V5 — Interactive research dashboard and SQL analytics
+## V5 - Interactive research dashboard and SQL analytics
 
 Run locally with Python 3.12 or newer (no third-party packages needed):
 
@@ -104,7 +104,7 @@ Open http://127.0.0.1:8765. Explore SQLite aggregations, scenario predictions fr
 
 Test: `python -m unittest discover -s tests -p test_dashboard.py -v`.
 
-## V6 — Versioned inference service and container packaging
+## V6 - Versioned inference service and container packaging
 
 Build a reproducible verified release and serve it without retraining at startup:
 
