@@ -3,6 +3,7 @@ import argparse
 import json
 import math
 import sqlite3
+from contextlib import closing
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -17,7 +18,7 @@ MAX_BODY=8192
 
 def sql_summary(rows):
     """In-memory SQL analysis; export aggregates only, not input records."""
-    with sqlite3.connect(":memory:") as conn:
+    with closing(sqlite3.connect(":memory:")) as conn:
         conn.execute("CREATE TABLE observations(gpa REAL, absences INTEGER, study REAL, tutoring INTEGER, support INTEGER)")
         conn.executemany("INSERT INTO observations VALUES(?,?,?,?,?)",[
             (r["GPA"],r["Absences"],r["StudyTimeWeekly"],r["Tutoring"],r["ParentalSupport"]) for r in rows])

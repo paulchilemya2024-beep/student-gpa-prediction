@@ -103,3 +103,23 @@ python -m gpa_predictor.dashboard
 Open http://127.0.0.1:8765. Explore SQLite aggregations, scenario predictions from the actual calibrated V4 model, model comparison, feature ablation, learning curves and subgroup audit charts. Use only fictional profiles; this is a local research demonstration, not a decision tool. The server verifies dataset fingerprints and the V4 calibration snapshot before serving. See [V5 learning guide](docs/V5_LEARNING.md).
 
 Test: `python -m unittest discover -s tests -p test_dashboard.py -v`.
+
+## V6 — Versioned inference service and container packaging
+
+Build a reproducible verified release and serve it without retraining at startup:
+
+```powershell
+python -m gpa_predictor.release --output artifacts/release
+python -m gpa_predictor.service --release artifacts/release
+``
+
+Open http://127.0.0.1:8765. The service adds versioned prediction, model metadata, readiness, health and Prometheus-format operational metrics. See [V6 learning guide](docs/V6_LEARNING.md) for API endpoints, deployment design and security limitations.
+
+Container (Docker Desktop must be running):
+
+```powershell
+docker compose config
+docker compose up --build
+``
+
+The multi-stage container serves the model and aggregate research only, without copying the CSV into its runtime stage. Waitress is used in the container; the dependency-free development server remains available locally. Docker Compose binds the service to loopback. This is not a public production service. Container runtime is pending verification; the local release and HTTP serving tests passed.

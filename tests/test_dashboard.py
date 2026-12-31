@@ -57,6 +57,8 @@ class DashboardTests(unittest.TestCase):
         for value in ({"Age":17},{**SYNTHETIC_PROFILE,"GPA":3},{**SYNTHETIC_PROFILE,"Absences":99}):
             with self.assertRaises(HTTPError) as cm:self.post(value)
             self.assertEqual(cm.exception.code,400)
+            cm.exception.close()
         for path in ("/student_performance.csv","/artifacts/v4/calibrated_model.json","/../README.md"):
             with self.assertRaises(HTTPError) as cm:self.get(path)
             self.assertEqual(cm.exception.code,404)
+            cm.exception.close()

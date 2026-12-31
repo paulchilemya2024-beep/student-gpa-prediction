@@ -112,3 +112,29 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest discover -s tests -p test_dashboard.py -v
+
+  serving:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests -p test_service.py -v
+      - run: python -m gpa_predictor.release --output artifacts/release
+      - run: docker compose config --quiet
+      - run: docker compose up --build -d
+      - name: Verify container readiness and prediction
+        run: |
+          for n in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:8765/readyz; then break; fi
+            sleep 2
+          done
+          curl --fail --silent http://127.0.0.1:8765/readyz
+          curl --fail --silent http://127.0.0.1:8765/api/v1/model
+          curl --fail --silent -H 'Content-Type: application/json' -d '{"StudyTimeWeekly":12,"Absences":8,"ParentalEducation":2,"ParentalSupport":3,"Tutoring":1,"Extracurricular":1,"Sports":0,"Music":0,"Volunteering":1}' http://127.0.0.1:8765/api/v1/predict
+          curl --fail --silent http://127.0.0.1:8765/metrics
+          docker compose exec -T gpa python -c "from pathlib import Path; assert not Path('/app/student_performance.csv').exists()"
+      - if: always()
+        run: docker compose down

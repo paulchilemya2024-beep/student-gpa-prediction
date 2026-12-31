@@ -1,0 +1,9 @@
+.git
+.github
+artifacts
+**/__pycache__
+**/*.pyc
+.venv
+tests
+student.ipynb
+ridge_gpa_model.joblib
