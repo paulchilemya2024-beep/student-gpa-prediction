@@ -1,4 +1,4 @@
-# V4 model card — Student GPA Predictor
+# V4 model card - Student GPA Predictor
 
 ## Intended use
 Educational research demonstration: retrospective GPA estimation, uncertainty communication and model diagnostics with the already explored repository dataset. Not approved for real-world student evaluation, admissions, financial aid, academic placement, discipline, intervention allocation, or other consequential decisions. Do not collect or publish identifiable student records.
